@@ -1,0 +1,1615 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//vidiots-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Vidiots
+X-WR-CALNAME:Vidiots
+X-WR-TIMEZONE:America/Los_Angeles
+X-WR-CALDESC:Unofficial calendar of screenings at Vidiots in Los Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:showtime-4914090@vidiots-calendar
+DTSTART:20261226T200000Z
+DTEND:20261226T212200Z
+SUMMARY:Alice in Wonderland (1951)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Clyde Geronimi\, Hamilton Luske\, 
+ Wilfred Jackson\nRun time: 75 min\nFormat: Digital\nLanguage: English\nSer
+ ies: Films for Everyone\, TeenTix LA\n\nTickets: https://vidiotsfoundation
+ .org/purchase/4914090/\nDetails: https://vidiotsfoundation.org/movies/alic
+ e-in-wonderland/
+URL:https://vidiotsfoundation.org/purchase/4914090/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5044012@vidiots-calendar
+DTSTART:20261226T210000Z
+DTEND:20261226T221700Z
+SUMMARY:[Walk-Up] CatVideoFest 2026 (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:LIMITED WALK-UP: online tickets are gone. A limited number are 
+ sold at the box office 45 minutes before showtime\, first come\, first ser
+ ved.\n\nScreen: MUBI Microcinema\nRun time: 70 min\nFormat: Digital\nLangu
+ age: English\nSeries: Films for Everyone\n\nDetails: https://vidiotsfounda
+ tion.org/movies/catvideofest-2026/
+URL:https://vidiotsfoundation.org/movies/catvideofest-2026/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-4914089@vidiots-calendar
+DTSTART:20261226T224500Z
+DTEND:20261227T005700Z
+SUMMARY:The Apartment (1960)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Billy Wilder\nRun time: 125 min\nF
+ ormat: Digital\nLanguage: English\nSeries: Special Guests in Attendance\, 
+ TeenTix LA\n\nTickets: https://vidiotsfoundation.org/purchase/4914089/\nDe
+ tails: https://vidiotsfoundation.org/movies/the-apartment/
+URL:https://vidiotsfoundation.org/purchase/4914089/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5044013@vidiots-calendar
+DTSTART:20261227T000000Z
+DTEND:20261227T014400Z
+SUMMARY:The Friend’s House is Here (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Hossein Keshavarz\, Maryam 
+ Ataei\nRun time: 97 min\nFormat: Digital\nLanguage: Persian (Farsi) with E
+ nglish Subtitles\n\nTickets: https://vidiotsfoundation.org/purchase/504401
+ 3/\nDetails: https://vidiotsfoundation.org/movies/the-friends-house-is-her
+ e/
+URL:https://vidiotsfoundation.org/purchase/5044013/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-4914076@vidiots-calendar
+DTSTART:20261227T020000Z
+DTEND:20261227T045000Z
+SUMMARY:New York\, New York (1977)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Martin Scorsese\nRun time: 163 min
+ \nFormat: Digital\nLanguage: English\n\nTickets: https://vidiotsfoundation
+ .org/purchase/4914076/\nDetails: https://vidiotsfoundation.org/movies/new-
+ york-new-york/
+URL:https://vidiotsfoundation.org/purchase/4914076/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5044014@vidiots-calendar
+DTSTART:20261227T024500Z
+DTEND:20261227T044300Z
+SUMMARY:[Walk-Up] Bitter Christmas (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:LIMITED WALK-UP: online tickets are gone. A limited number are 
+ sold at the box office 45 minutes before showtime\, first come\, first ser
+ ved.\n\nScreen: MUBI Microcinema\nDirector: Pedro Almodóvar\nRun time: 11
+ 1 min\nFormat: Digital\nLanguage: Spanish with English subtitles\n\nDetail
+ s: https://vidiotsfoundation.org/movies/bitter-christmas/
+URL:https://vidiotsfoundation.org/movies/bitter-christmas/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-4914078@vidiots-calendar
+DTSTART:20261227T053000Z
+DTEND:20261227T081500Z
+SUMMARY:Vidiots Hornyfest – Lust\, Caution (2007)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Ang Lee\nRun time: 158 min\nFormat
+ : Digital\nLanguage: Mandarin with English Subtitles\nSeries: Vidiots Horn
+ yfest\n\nTickets: https://vidiotsfoundation.org/purchase/4914078/\nDetails
+ : https://vidiotsfoundation.org/movies/lust-caution/
+URL:https://vidiotsfoundation.org/purchase/4914078/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5044021@vidiots-calendar
+DTSTART:20261227T054500Z
+DTEND:20261227T075400Z
+SUMMARY:[Walk-Up] Club Kid (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:LIMITED WALK-UP: online tickets are gone. A limited number are 
+ sold at the box office 45 minutes before showtime\, first come\, first ser
+ ved.\n\nScreen: MUBI Microcinema\nDirector: Jordan Firstman\nRun time: 122
+  min\nFormat: Digital\nLanguage: English\n\nDetails: https://vidiotsfounda
+ tion.org/movies/club-kid/
+URL:https://vidiotsfoundation.org/movies/club-kid/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-4918347@vidiots-calendar
+DTSTART:20261227T200000Z
+DTEND:20261227T230600Z
+SUMMARY:[Walk-Up] The Lord of the Rings: The Fellowship of the Ring (2001)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:LIMITED WALK-UP: online tickets are gone. A limited number are 
+ sold at the box office 45 minutes before showtime\, first come\, first ser
+ ved.\n\nScreen: The Eagle\nDirector: Peter Jackson\nRun time: 179 min\nFor
+ mat: Digital\nLanguage: English\n\nDetails: https://vidiotsfoundation.org/
+ movies/the-lord-of-the-rings-the-fellowship-of-the-ring/
+URL:https://vidiotsfoundation.org/movies/the-lord-of-the-rings-the-fellowsh
+ ip-of-the-ring/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5044047@vidiots-calendar
+DTSTART:20261227T210000Z
+DTEND:20261227T230900Z
+SUMMARY:[Walk-Up] Club Kid (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:LIMITED WALK-UP: online tickets are gone. A limited number are 
+ sold at the box office 45 minutes before showtime\, first come\, first ser
+ ved.\n\nScreen: MUBI Microcinema\nDirector: Jordan Firstman\nRun time: 122
+  min\nFormat: Digital\nLanguage: English\n\nDetails: https://vidiotsfounda
+ tion.org/movies/club-kid/
+URL:https://vidiotsfoundation.org/movies/club-kid/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-4918348@vidiots-calendar
+DTSTART:20261228T000000Z
+DTEND:20261228T030600Z
+SUMMARY:The Lord of the Rings: The Two Towers (2002)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Peter Jackson\nRun time: 179 min\n
+ Format: Digital\nLanguage: English\n\nTickets: https://vidiotsfoundation.o
+ rg/purchase/4918348/\nDetails: https://vidiotsfoundation.org/movies/the-lo
+ rd-of-the-rings-the-two-towers/
+URL:https://vidiotsfoundation.org/purchase/4918348/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5044048@vidiots-calendar
+DTSTART:20261228T003000Z
+DTEND:20261228T022800Z
+SUMMARY:Bitter Christmas (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Pedro Almodóvar\nRun time:
+  111 min\nFormat: Digital\nLanguage: Spanish with English subtitles\n\nTic
+ kets: https://vidiotsfoundation.org/purchase/5044048/\nDetails: https://vi
+ diotsfoundation.org/movies/bitter-christmas/
+URL:https://vidiotsfoundation.org/purchase/5044048/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5044049@vidiots-calendar
+DTSTART:20261228T033000Z
+DTEND:20261228T051400Z
+SUMMARY:The Friend’s House is Here (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Hossein Keshavarz\, Maryam 
+ Ataei\nRun time: 97 min\nFormat: Digital\nLanguage: Persian (Farsi) with E
+ nglish Subtitles\n\nTickets: https://vidiotsfoundation.org/purchase/504404
+ 9/\nDetails: https://vidiotsfoundation.org/movies/the-friends-house-is-her
+ e/
+URL:https://vidiotsfoundation.org/purchase/5044049/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-4918349@vidiots-calendar
+DTSTART:20261228T034500Z
+DTEND:20261228T071300Z
+SUMMARY:The Lord of the Rings: The Return of the King (2003)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Peter Jackson\nRun time: 201 min\n
+ Format: Digital\nLanguage: English\n\nTickets: https://vidiotsfoundation.o
+ rg/purchase/4918349/\nDetails: https://vidiotsfoundation.org/movies/the-lo
+ rd-of-the-rings-the-return-of-the-king/
+URL:https://vidiotsfoundation.org/purchase/4918349/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5044093@vidiots-calendar
+DTSTART:20261228T234500Z
+DTEND:20261229T014300Z
+SUMMARY:Bitter Christmas (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Pedro Almodóvar\nRun time:
+  111 min\nFormat: Digital\nLanguage: Spanish with English subtitles\n\nTic
+ kets: https://vidiotsfoundation.org/purchase/5044093/\nDetails: https://vi
+ diotsfoundation.org/movies/bitter-christmas/
+URL:https://vidiotsfoundation.org/purchase/5044093/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-4933226@vidiots-calendar
+DTSTART:20261229T000000Z
+DTEND:20261229T023000Z
+SUMMARY:The Chronicles of Narnia: The Lion\, the Witch and the Wardrobe (20
+ 05)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Andrew Adamson\nRun time: 143 min\
+ nFormat: Digital\nLanguage: English\nSeries: Films for Everyone\, TeenTix 
+ LA\n\nTickets: https://vidiotsfoundation.org/purchase/4933226/\nDetails: h
+ ttps://vidiotsfoundation.org/movies/the-chronicles-of-narnia-the-lion-the-
+ witch-and-the-wardrobe/
+URL:https://vidiotsfoundation.org/purchase/4933226/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5044092@vidiots-calendar
+DTSTART:20261229T030000Z
+DTEND:20261229T044400Z
+SUMMARY:The Friend’s House is Here (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Hossein Keshavarz\, Maryam 
+ Ataei\nRun time: 97 min\nFormat: Digital\nLanguage: Persian (Farsi) with E
+ nglish Subtitles\n\nTickets: https://vidiotsfoundation.org/purchase/504409
+ 2/\nDetails: https://vidiotsfoundation.org/movies/the-friends-house-is-her
+ e/
+URL:https://vidiotsfoundation.org/purchase/5044092/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-4933227@vidiots-calendar
+DTSTART:20261229T033000Z
+DTEND:20261229T054900Z
+SUMMARY:Vidiots Hornyfest – Call Me by Your Name (2017)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Luca Guadagnino\nRun time: 132 min
+ \nFormat: Digital\nLanguage: English\nSeries: Doors Open at 6\, Vidiots Ho
+ rnyfest\n\nTickets: https://vidiotsfoundation.org/purchase/4933227/\nDetai
+ ls: https://vidiotsfoundation.org/movies/call-me-by-your-name/
+URL:https://vidiotsfoundation.org/purchase/4933227/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-4933256@vidiots-calendar
+DTSTART:20261230T000000Z
+DTEND:20261230T021400Z
+SUMMARY:Ocean’s Eleven (1960)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Lewis Milestone\nRun time: 127 min
+ \nFormat: Digital\nLanguage: English\nSeries: TeenTix LA\n\nTickets: https
+ ://vidiotsfoundation.org/purchase/4933256/\nDetails: https://vidiotsfounda
+ tion.org/movies/oceans-eleven-1960/
+URL:https://vidiotsfoundation.org/purchase/4933256/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5044095@vidiots-calendar
+DTSTART:20261230T003000Z
+DTEND:20261230T014700Z
+SUMMARY:[Walk-Up] CatVideoFest 2026 (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:LIMITED WALK-UP: online tickets are gone. A limited number are 
+ sold at the box office 45 minutes before showtime\, first come\, first ser
+ ved.\n\nScreen: MUBI Microcinema\nRun time: 70 min\nFormat: Digital\nLangu
+ age: English\nSeries: Films for Everyone\n\nDetails: https://vidiotsfounda
+ tion.org/movies/catvideofest-2026/
+URL:https://vidiotsfoundation.org/movies/catvideofest-2026/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5044096@vidiots-calendar
+DTSTART:20261230T030000Z
+DTEND:20261230T045800Z
+SUMMARY:Bitter Christmas (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Pedro Almodóvar\nRun time:
+  111 min\nFormat: Digital\nLanguage: Spanish with English subtitles\n\nTic
+ kets: https://vidiotsfoundation.org/purchase/5044096/\nDetails: https://vi
+ diotsfoundation.org/movies/bitter-christmas/
+URL:https://vidiotsfoundation.org/purchase/5044096/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-4942966@vidiots-calendar
+DTSTART:20261230T033000Z
+DTEND:20261230T052800Z
+SUMMARY:Star Trek: First Contact (1996)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Jonathan Frakes\nRun time: 111 min
+ \nFormat: Digital\nLanguage: English\nSeries: Remembering Sir Patrick Stew
+ art\n\nTickets: https://vidiotsfoundation.org/purchase/4942966/\nDetails: 
+ https://vidiotsfoundation.org/movies/star-trek-first-contact/
+URL:https://vidiotsfoundation.org/purchase/4942966/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-4933284@vidiots-calendar
+DTSTART:20261231T003000Z
+DTEND:20261231T021300Z
+SUMMARY:When Harry Met Sally… (1989)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Rob Reiner\nRun time: 96 min\nForm
+ at: Digital\nLanguage: English\nSeries: Remembering Rob Reiner\n\nTickets:
+  https://vidiotsfoundation.org/purchase/4933284/\nDetails: https://vidiots
+ foundation.org/movies/when-harry-met-sally/
+URL:https://vidiotsfoundation.org/purchase/4933284/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5044123@vidiots-calendar
+DTSTART:20261231T004500Z
+DTEND:20261231T020200Z
+SUMMARY:[Walk-Up] CatVideoFest 2026 (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:LIMITED WALK-UP: online tickets are gone. A limited number are 
+ sold at the box office 45 minutes before showtime\, first come\, first ser
+ ved.\n\nScreen: MUBI Microcinema\nRun time: 70 min\nFormat: Digital\nLangu
+ age: English\nSeries: Films for Everyone\n\nDetails: https://vidiotsfounda
+ tion.org/movies/catvideofest-2026/
+URL:https://vidiotsfoundation.org/movies/catvideofest-2026/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5044117@vidiots-calendar
+DTSTART:20261231T030000Z
+DTEND:20261231T045800Z
+SUMMARY:Bitter Christmas (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Pedro Almodóvar\nRun time:
+  111 min\nFormat: Digital\nLanguage: Spanish with English subtitles\n\nTic
+ kets: https://vidiotsfoundation.org/purchase/5044117/\nDetails: https://vi
+ diotsfoundation.org/movies/bitter-christmas/
+URL:https://vidiotsfoundation.org/purchase/5044117/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-4933285@vidiots-calendar
+DTSTART:20261231T033000Z
+DTEND:20261231T054700Z
+SUMMARY:[Walk-Up] Phantom Thread (2017)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:LIMITED WALK-UP: online tickets are gone. A limited number are 
+ sold at the box office 45 minutes before showtime\, first come\, first ser
+ ved.\n\nScreen: The Eagle\nDirector: Paul Thomas Anderson\nRun time: 130 m
+ in\nFormat: Digital\nLanguage: English\nSeries: Doors Open at 6\n\nDetails
+ : https://vidiotsfoundation.org/movies/phantom-thread/
+URL:https://vidiotsfoundation.org/movies/phantom-thread/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-4933287@vidiots-calendar
+DTSTART:20261231T220000Z
+DTEND:20261231T235700Z
+SUMMARY:Sunset Boulevard (1950)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Billy Wilder\nRun time: 110 min\nF
+ ormat: Digital\nLanguage: English\n\nTickets: https://vidiotsfoundation.or
+ g/purchase/4933287/\nDetails: https://vidiotsfoundation.org/movies/sunset-
+ boulevard/
+URL:https://vidiotsfoundation.org/purchase/4933287/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5044130@vidiots-calendar
+DTSTART:20261231T223000Z
+DTEND:20270101T002800Z
+SUMMARY:Bitter Christmas (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Pedro Almodóvar\nRun time:
+  111 min\nFormat: Digital\nLanguage: Spanish with English subtitles\n\nTic
+ kets: https://vidiotsfoundation.org/purchase/5044130/\nDetails: https://vi
+ diotsfoundation.org/movies/bitter-christmas/
+URL:https://vidiotsfoundation.org/purchase/5044130/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5063535@vidiots-calendar
+DTSTART:20270102T193000Z
+DTEND:20270102T211000Z
+SUMMARY:The Dark Crystal (1982)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Frank Oz\, Jim Henson\nRun time: 9
+ 3 min\nFormat: Digital\nLanguage: English\nSeries: Films for Everyone\n\nT
+ ickets: https://vidiotsfoundation.org/purchase/5063535/\nDetails: https://
+ vidiotsfoundation.org/movies/the-dark-crystal/
+URL:https://vidiotsfoundation.org/purchase/5063535/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5090556@vidiots-calendar
+DTSTART:20270102T201500Z
+DTEND:20270102T215100Z
+SUMMARY:Nuisance Bear (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Gabriela Osio Vanden\, Jack
+  Weisman\nRun time: 89 min\nFormat: Digital\nLanguage: English\nSeries: Gr
+ oundbreaking Non-Fiction\n\nTickets: https://vidiotsfoundation.org/purchas
+ e/5090556/\nDetails: https://vidiotsfoundation.org/movies/nuisance-bear/
+URL:https://vidiotsfoundation.org/purchase/5090556/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5063537@vidiots-calendar
+DTSTART:20270102T220000Z
+DTEND:20270103T000000Z
+SUMMARY:The Philadelphia Story (1940)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: George Cukor\nRun time: 113 min\nF
+ ormat: Digital\nLanguage: English\n\nTickets: https://vidiotsfoundation.or
+ g/purchase/5063537/\nDetails: https://vidiotsfoundation.org/movies/the-phi
+ ladelphia-story/
+URL:https://vidiotsfoundation.org/purchase/5063537/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5069713@vidiots-calendar
+DTSTART:20270102T224500Z
+DTEND:20270103T002100Z
+SUMMARY:Nuisance Bear (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Gabriela Osio Vanden\, Jack
+  Weisman\nRun time: 89 min\nFormat: Digital\nLanguage: English\nSeries: Gr
+ oundbreaking Non-Fiction\n\nTickets: https://vidiotsfoundation.org/purchas
+ e/5069713/\nDetails: https://vidiotsfoundation.org/movies/nuisance-bear/
+URL:https://vidiotsfoundation.org/purchase/5069713/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5069714@vidiots-calendar
+DTSTART:20270103T013000Z
+DTEND:20270103T035900Z
+SUMMARY:Minotaur (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Andrei Zvyagintsev\nRun tim
+ e: 142 min\nFormat: Digital\nLanguage: French with English subtitles\n\nTi
+ ckets: https://vidiotsfoundation.org/purchase/5069714/\nDetails: https://v
+ idiotsfoundation.org/movies/minotaur/
+URL:https://vidiotsfoundation.org/purchase/5069714/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5063540@vidiots-calendar
+DTSTART:20270103T043000Z
+DTEND:20270103T065800Z
+SUMMARY:Vidiots Hornyfest: Magic Mike XXL and My Year of Dicks (2015)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Gregory Jacobs\nRun time: 141 min\
+ nFormat: Digital\nLanguage: English\nSeries: Special Guests in Attendance\
+ n\nTickets: https://vidiotsfoundation.org/purchase/5063540/\nDetails: http
+ s://vidiotsfoundation.org/movies/magic-mike-xxl/
+URL:https://vidiotsfoundation.org/purchase/5063540/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5069715@vidiots-calendar
+DTSTART:20270103T050000Z
+DTEND:20270103T072900Z
+SUMMARY:Minotaur (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Andrei Zvyagintsev\nRun tim
+ e: 142 min\nFormat: Digital\nLanguage: French with English subtitles\n\nTi
+ ckets: https://vidiotsfoundation.org/purchase/5069715/\nDetails: https://v
+ idiotsfoundation.org/movies/minotaur/
+URL:https://vidiotsfoundation.org/purchase/5069715/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5063542@vidiots-calendar
+DTSTART:20270103T203000Z
+DTEND:20270103T222000Z
+SUMMARY:Kiki’s Delivery Service (English Dubbed) (1989)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Hayao Miyazaki\nRun time: 103 min\
+ nFormat: Digital\nLanguage: English Dubbed\nSeries: Films for Everyone\n\n
+ Tickets: https://vidiotsfoundation.org/purchase/5063542/\nDetails: https:/
+ /vidiotsfoundation.org/movies/kikis-delivery-service/
+URL:https://vidiotsfoundation.org/purchase/5063542/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5069749@vidiots-calendar
+DTSTART:20270103T210000Z
+DTEND:20270103T223600Z
+SUMMARY:Nuisance Bear (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Gabriela Osio Vanden\, Jack
+  Weisman\nRun time: 89 min\nFormat: Digital\nLanguage: English\n\nTickets:
+  https://vidiotsfoundation.org/purchase/5069749/\nDetails: https://vidiots
+ foundation.org/movies/nuisance-bear/
+URL:https://vidiotsfoundation.org/purchase/5069749/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5063547@vidiots-calendar
+DTSTART:20270103T234500Z
+DTEND:20270104T020000Z
+SUMMARY:Vertigo (1958)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Alfred Hitchcock\nRun time: 128 mi
+ n\nFormat: Digital\nLanguage: English\n\nTickets: https://vidiotsfoundatio
+ n.org/purchase/5063547/\nDetails: https://vidiotsfoundation.org/movies/ver
+ tigo/
+URL:https://vidiotsfoundation.org/purchase/5063547/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5069755@vidiots-calendar
+DTSTART:20270104T000000Z
+DTEND:20270104T022900Z
+SUMMARY:Minotaur (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Andrei Zvyagintsev\nRun tim
+ e: 142 min\nFormat: Digital\nLanguage: French with English subtitles\n\nTi
+ ckets: https://vidiotsfoundation.org/purchase/5069755/\nDetails: https://v
+ idiotsfoundation.org/movies/minotaur/
+URL:https://vidiotsfoundation.org/purchase/5069755/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5063566@vidiots-calendar
+DTSTART:20270104T030000Z
+DTEND:20270104T053900Z
+SUMMARY:The Dark Knight on 35mm (2008)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Christopher Nolan\nRun time: 152 m
+ in\nFormat: 35mm Film\nLanguage: English\nSeries: Remembering Sir Michael 
+ Caine\n\nTickets: https://vidiotsfoundation.org/purchase/5063566/\nDetails
+ : https://vidiotsfoundation.org/movies/the-dark-knight/
+URL:https://vidiotsfoundation.org/purchase/5063566/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5069754@vidiots-calendar
+DTSTART:20270104T033000Z
+DTEND:20270104T055900Z
+SUMMARY:Minotaur (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Andrei Zvyagintsev\nRun tim
+ e: 142 min\nFormat: Digital\nLanguage: French with English subtitles\n\nTi
+ ckets: https://vidiotsfoundation.org/purchase/5069754/\nDetails: https://v
+ idiotsfoundation.org/movies/minotaur/
+URL:https://vidiotsfoundation.org/purchase/5069754/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5094591@vidiots-calendar
+DTSTART:20270105T033000Z
+DTEND:20270105T055900Z
+SUMMARY:Minotaur (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Andrei Zvyagintsev\nRun tim
+ e: 142 min\nFormat: Digital\nLanguage: French with English subtitles\n\nTi
+ ckets: https://vidiotsfoundation.org/purchase/5094591/\nDetails: https://v
+ idiotsfoundation.org/movies/minotaur/
+URL:https://vidiotsfoundation.org/purchase/5094591/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5094592@vidiots-calendar
+DTSTART:20270106T030000Z
+DTEND:20270106T052900Z
+SUMMARY:Minotaur (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Andrei Zvyagintsev\nRun tim
+ e: 142 min\nFormat: Digital\nLanguage: French with English subtitles\n\nTi
+ ckets: https://vidiotsfoundation.org/purchase/5094592/\nDetails: https://v
+ idiotsfoundation.org/movies/minotaur/
+URL:https://vidiotsfoundation.org/purchase/5094592/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5104319@vidiots-calendar
+DTSTART:20270106T033000Z
+DTEND:20270106T052800Z
+SUMMARY:Blow-Up (1966)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Michelangelo Antonioni\nRun time: 
+ 111 min\nFormat: Digital\nLanguage: English\nSeries: Doors Open at 6\n\nTi
+ ckets: https://vidiotsfoundation.org/purchase/5104319/\nDetails: https://v
+ idiotsfoundation.org/movies/blow-up/
+URL:https://vidiotsfoundation.org/purchase/5104319/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5094297@vidiots-calendar
+DTSTART:20270108T000000Z
+DTEND:20270108T021500Z
+SUMMARY:Vertigo (1958)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Alfred Hitchcock\nRun time: 128 mi
+ n\nFormat: Digital\nLanguage: English\n\nTickets: https://vidiotsfoundatio
+ n.org/purchase/5094297/\nDetails: https://vidiotsfoundation.org/movies/ver
+ tigo/
+URL:https://vidiotsfoundation.org/purchase/5094297/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5090593@vidiots-calendar
+DTSTART:20270108T033000Z
+DTEND:20270108T051600Z
+SUMMARY:Metropolitan on 35mm (1990)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Whit Stillman\nRun time: 99 min\nF
+ ormat: 35mm Film\nLanguage: English\nSeries: Doors Open at 6\, Special Gue
+ sts in Attendance\n\nTickets: https://vidiotsfoundation.org/purchase/50905
+ 93/\nDetails: https://vidiotsfoundation.org/movies/metropolitan/
+URL:https://vidiotsfoundation.org/purchase/5090593/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5071552@vidiots-calendar
+DTSTART:20270109T030000Z
+DTEND:20270109T062400Z
+SUMMARY:All of a Sudden (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Ryūsuke Hamaguchi\nRun tim
+ e: 197 min\nFormat: Digital\nLanguage: French and Japanese with English su
+ btitles\n\nTickets: https://vidiotsfoundation.org/purchase/5071552/\nDetai
+ ls: https://vidiotsfoundation.org/movies/all-of-a-sudden/
+URL:https://vidiotsfoundation.org/purchase/5071552/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5063619@vidiots-calendar
+DTSTART:20270109T200000Z
+DTEND:20270109T214200Z
+SUMMARY:Inside Out (2015)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Pete Docter\nRun time: 95 min\nFor
+ mat: Digital\nLanguage: English\nSeries: Films for Everyone\n\nTickets: ht
+ tps://vidiotsfoundation.org/purchase/5063619/\nDetails: https://vidiotsfou
+ ndation.org/movies/inside-out/
+URL:https://vidiotsfoundation.org/purchase/5063619/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5063620@vidiots-calendar
+DTSTART:20270109T230000Z
+DTEND:20270110T014900Z
+SUMMARY:Toni Erdmann (2016)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Maren Ade\nRun time: 162 min\nForm
+ at: Digital\nLanguage: German with English subtitles\n\nTickets: https://v
+ idiotsfoundation.org/purchase/5063620/\nDetails: https://vidiotsfoundation
+ .org/movies/toni-erdmann/
+URL:https://vidiotsfoundation.org/purchase/5063620/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5071562@vidiots-calendar
+DTSTART:20270110T011500Z
+DTEND:20270110T043900Z
+SUMMARY:All of a Sudden (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Ryūsuke Hamaguchi\nRun tim
+ e: 197 min\nFormat: Digital\nLanguage: French and Japanese with English su
+ btitles\n\nTickets: https://vidiotsfoundation.org/purchase/5071562/\nDetai
+ ls: https://vidiotsfoundation.org/movies/all-of-a-sudden/
+URL:https://vidiotsfoundation.org/purchase/5071562/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5063622@vidiots-calendar
+DTSTART:20270110T030000Z
+DTEND:20270110T050100Z
+SUMMARY:Something Wild (1986)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Jonathan Demme\nRun time: 114 min\
+ nFormat: Digital\nLanguage: English\n\nTickets: https://vidiotsfoundation.
+ org/purchase/5063622/\nDetails: https://vidiotsfoundation.org/movies/somet
+ hing-wild/
+URL:https://vidiotsfoundation.org/purchase/5063622/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5071566@vidiots-calendar
+DTSTART:20270110T053000Z
+DTEND:20270110T071000Z
+SUMMARY:Screamplay (1984)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Rufus Butler Seder\nRun tim
+ e: 93 min\nFormat: Digital\nLanguage: English\n\nTickets: https://vidiotsf
+ oundation.org/purchase/5071566/\nDetails: https://vidiotsfoundation.org/mo
+ vies/screamplay/
+URL:https://vidiotsfoundation.org/purchase/5071566/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5090715@vidiots-calendar
+DTSTART:20270110T054500Z
+DTEND:20270110T073500Z
+SUMMARY:Altered States on 35mm (1980)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Ken Russell\nRun time: 103 min\nFo
+ rmat: 35mm Film\nLanguage: English\n\nTickets: https://vidiotsfoundation.o
+ rg/purchase/5090715/\nDetails: https://vidiotsfoundation.org/movies/altere
+ d-states/
+URL:https://vidiotsfoundation.org/purchase/5090715/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5071593@vidiots-calendar
+DTSTART:20270110T210000Z
+DTEND:20270110T224000Z
+SUMMARY:Screamplay (1984)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Rufus Butler Seder\nRun tim
+ e: 93 min\nFormat: Digital\nLanguage: English\n\nTickets: https://vidiotsf
+ oundation.org/purchase/5071593/\nDetails: https://vidiotsfoundation.org/mo
+ vies/screamplay/
+URL:https://vidiotsfoundation.org/purchase/5071593/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5063633@vidiots-calendar
+DTSTART:20270110T211500Z
+DTEND:20270110T223500Z
+SUMMARY:The Adventures of Elmo in Grouchland (1999)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Gary Halvorson\nRun time: 73 min\n
+ Format: Digital\nLanguage: English\nSeries: Films for Everyone\n\nTickets:
+  https://vidiotsfoundation.org/purchase/5063633/\nDetails: https://vidiots
+ foundation.org/movies/the-adventures-of-elmo-in-grouchland/
+URL:https://vidiotsfoundation.org/purchase/5063633/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5071567@vidiots-calendar
+DTSTART:20270110T233000Z
+DTEND:20270111T025400Z
+SUMMARY:All of a Sudden (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Ryūsuke Hamaguchi\nRun tim
+ e: 197 min\nFormat: Digital\nLanguage: French and Japanese with English su
+ btitles\n\nTickets: https://vidiotsfoundation.org/purchase/5071567/\nDetai
+ ls: https://vidiotsfoundation.org/movies/all-of-a-sudden/
+URL:https://vidiotsfoundation.org/purchase/5071567/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5063634@vidiots-calendar
+DTSTART:20270111T000000Z
+DTEND:20270111T013200Z
+SUMMARY:Viva Las Vegas on 35mm (1964)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: George Sidney\nRun time: 85 min\nF
+ ormat: 35mm Film\nLanguage: English\nSeries: Live Show\n\nTickets: https:/
+ /vidiotsfoundation.org/purchase/5063634/\nDetails: https://vidiotsfoundati
+ on.org/movies/viva-las-vegas/
+URL:https://vidiotsfoundation.org/purchase/5063634/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5063635@vidiots-calendar
+DTSTART:20270111T030000Z
+DTEND:20270111T044100Z
+SUMMARY:Days of Heaven (1978)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Terrence Malick\nRun time: 94 min\
+ nFormat: 4K Digital\nLanguage: English\n\nTickets: https://vidiotsfoundati
+ on.org/purchase/5063635/\nDetails: https://vidiotsfoundation.org/movies/da
+ ys-of-heaven/
+URL:https://vidiotsfoundation.org/purchase/5063635/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5071569@vidiots-calendar
+DTSTART:20270111T034500Z
+DTEND:20270111T052500Z
+SUMMARY:Screamplay (1984)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Rufus Butler Seder\nRun tim
+ e: 93 min\nFormat: Digital\nLanguage: English\n\nTickets: https://vidiotsf
+ oundation.org/purchase/5071569/\nDetails: https://vidiotsfoundation.org/mo
+ vies/screamplay/
+URL:https://vidiotsfoundation.org/purchase/5071569/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5100559@vidiots-calendar
+DTSTART:20270112T030000Z
+DTEND:20270112T062400Z
+SUMMARY:All of a Sudden (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Ryūsuke Hamaguchi\nRun tim
+ e: 197 min\nFormat: Digital\nLanguage: French and Japanese with English su
+ btitles\n\nTickets: https://vidiotsfoundation.org/purchase/5100559/\nDetai
+ ls: https://vidiotsfoundation.org/movies/all-of-a-sudden/
+URL:https://vidiotsfoundation.org/purchase/5100559/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5100561@vidiots-calendar
+DTSTART:20270113T023000Z
+DTEND:20270113T055400Z
+SUMMARY:All of a Sudden (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Ryūsuke Hamaguchi\nRun tim
+ e: 197 min\nFormat: Digital\nLanguage: French and Japanese with English su
+ btitles\n\nTickets: https://vidiotsfoundation.org/purchase/5100561/\nDetai
+ ls: https://vidiotsfoundation.org/movies/all-of-a-sudden/
+URL:https://vidiotsfoundation.org/purchase/5100561/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5100563@vidiots-calendar
+DTSTART:20270114T023000Z
+DTEND:20270114T055400Z
+SUMMARY:All of a Sudden (2026)
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nDirector: Ryūsuke Hamaguchi\nRun tim
+ e: 197 min\nFormat: Digital\nLanguage: French and Japanese with English su
+ btitles\n\nTickets: https://vidiotsfoundation.org/purchase/5100563/\nDetai
+ ls: https://vidiotsfoundation.org/movies/all-of-a-sudden/
+URL:https://vidiotsfoundation.org/purchase/5100563/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5094315@vidiots-calendar
+DTSTART:20270114T030000Z
+DTEND:20270114T044600Z
+SUMMARY:Matinee (1993)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Joe Dante\nRun time: 99 min\nForma
+ t: Digital\nLanguage: English\nSeries: Doors Open at 6\, Special Guests in
+  Attendance\n\nTickets: https://vidiotsfoundation.org/purchase/5094315/\nD
+ etails: https://vidiotsfoundation.org/movies/matinee/
+URL:https://vidiotsfoundation.org/purchase/5094315/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5101145@vidiots-calendar
+DTSTART:20270115T030000Z
+DTEND:20270115T043700Z
+SUMMARY:Sweet 16mm – Shape-Shifting Animation
+LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
+ CA 90041
+DESCRIPTION:Screen: MUBI Microcinema\nRun time: 90 min\nFormat: 16mm Film\n
+ Series: Sweet 16mm\n\nTickets: https://vidiotsfoundation.org/purchase/5101
+ 145/\nDetails: https://vidiotsfoundation.org/movies/sweet-16mm-shape-shift
+ ing-animation/
+URL:https://vidiotsfoundation.org/purchase/5101145/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5094317@vidiots-calendar
+DTSTART:20270115T033000Z
+DTEND:20270115T052600Z
+SUMMARY:Mahogany (1975)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Berry Gordy\nRun time: 109 min\nFo
+ rmat: Digital\nLanguage: English\nSeries: Doors Open at 6\n\nTickets: http
+ s://vidiotsfoundation.org/purchase/5094317/\nDetails: https://vidiotsfound
+ ation.org/movies/mahogany/
+URL:https://vidiotsfoundation.org/purchase/5094317/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5063636@vidiots-calendar
+DTSTART:20270116T000000Z
+DTEND:20270116T015000Z
+SUMMARY:Kiki’s Delivery Service (Japanese with Subtitles) (1989)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Hayao Miyazaki\nRun time: 103 min\
+ nFormat: Digital\nLanguage: Japanese with English subtitles\nSeries: Films
+  for Everyone\n\nTickets: https://vidiotsfoundation.org/purchase/5063636/\
+ nDetails: https://vidiotsfoundation.org/movies/kikis-delivery-service-japa
+ nese-with-subtitles/
+URL:https://vidiotsfoundation.org/purchase/5063636/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5063643@vidiots-calendar
+DTSTART:20270116T030000Z
+DTEND:20270116T045700Z
+SUMMARY:Miss Congeniality (2000)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Donald Petrie\nRun time: 110 min\n
+ Format: Digital\nLanguage: English\nSeries: Remembering Sir Michael Caine\
+ n\nTickets: https://vidiotsfoundation.org/purchase/5063643/\nDetails: http
+ s://vidiotsfoundation.org/movies/miss-congeniality/
+URL:https://vidiotsfoundation.org/purchase/5063643/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5063644@vidiots-calendar
+DTSTART:20270116T054500Z
+DTEND:20270116T071900Z
+SUMMARY:Death Spa (1988)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Michael Fischa\nRun time: 87 min\n
+ Format: Digital\nLanguage: English\nSeries: What the Friday?!?\n\nTickets:
+  https://vidiotsfoundation.org/purchase/5063644/\nDetails: https://vidiots
+ foundation.org/movies/death-spa/
+URL:https://vidiotsfoundation.org/purchase/5063644/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5063648@vidiots-calendar
+DTSTART:20270116T210000Z
+DTEND:20270116T222200Z
+SUMMARY:Cats Don’t Dance on 35mm (1997)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Mark Dindal\nRun time: 75 min\nFor
+ mat: 35mm Film\nLanguage: English\nSeries: Films for Everyone\n\nTickets: 
+ https://vidiotsfoundation.org/purchase/5063648/\nDetails: https://vidiotsf
+ oundation.org/movies/cats-dont-dance/
+URL:https://vidiotsfoundation.org/purchase/5063648/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5063649@vidiots-calendar
+DTSTART:20270116T234500Z
+DTEND:20270117T014200Z
+SUMMARY:The Rules of the Game (1939)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Jean Renoir\nRun time: 110 min\nFo
+ rmat: Digital\nLanguage: French with English subtitles\n\nTickets: https:/
+ /vidiotsfoundation.org/purchase/5063649/\nDetails: https://vidiotsfoundati
+ on.org/movies/the-rules-of-the-game/
+URL:https://vidiotsfoundation.org/purchase/5063649/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5066201@vidiots-calendar
+DTSTART:20270117T030000Z
+DTEND:20270117T050100Z
+SUMMARY:Road House (1989)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Rowdy Herrington\nRun time: 114 mi
+ n\nLanguage: English\n\nTickets: https://vidiotsfoundation.org/purchase/50
+ 66201/\nDetails: https://vidiotsfoundation.org/movies/road-house/
+URL:https://vidiotsfoundation.org/purchase/5066201/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5090819@vidiots-calendar
+DTSTART:20270117T054500Z
+DTEND:20270117T075200Z
+SUMMARY:The Skin I Live In on 35mm (2011)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Pedro Almodóvar\nRun time: 120 mi
+ n\nFormat: 35mm Film\nLanguage: Spanish with English subtitles\n\nTickets:
+  https://vidiotsfoundation.org/purchase/5090819/\nDetails: https://vidiots
+ foundation.org/movies/the-skin-i-live-in/
+URL:https://vidiotsfoundation.org/purchase/5090819/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5090821@vidiots-calendar
+DTSTART:20270117T203000Z
+DTEND:20270117T222300Z
+SUMMARY:Cars 2 (2011)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: John Lasseter\nRun time: 106 min\n
+ Format: Digital\nLanguage: English\nSeries: Films for Everyone\n\nTickets:
+  https://vidiotsfoundation.org/purchase/5090821/\nDetails: https://vidiots
+ foundation.org/movies/cars-2/
+URL:https://vidiotsfoundation.org/purchase/5090821/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5090822@vidiots-calendar
+DTSTART:20270117T234500Z
+DTEND:20270118T015400Z
+SUMMARY:The Namesake (2007)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Mira Nair\nRun time: 122 min\nForm
+ at: Digital\nLanguage: English\n\nTickets: https://vidiotsfoundation.org/p
+ urchase/5090822/\nDetails: https://vidiotsfoundation.org/movies/the-namesa
+ ke/
+URL:https://vidiotsfoundation.org/purchase/5090822/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5090825@vidiots-calendar
+DTSTART:20270118T030000Z
+DTEND:20270118T043900Z
+SUMMARY:Beau Travail (2000)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Claire Denis\nRun time: 92 min\nFo
+ rmat: Digital\nLanguage: French with English subtitles\nSeries: Special Gu
+ ests in Attendance\n\nTickets: https://vidiotsfoundation.org/purchase/5090
+ 825/\nDetails: https://vidiotsfoundation.org/movies/beau-travail/
+URL:https://vidiotsfoundation.org/purchase/5090825/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5063536@vidiots-calendar
+DTSTART:20270119T033000Z
+DTEND:20270119T061100Z
+SUMMARY:Jackie Brown on 35mm (1997)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Quentin Tarantino\nRun time: 154 m
+ in\nFormat: 35mm Film\nLanguage: English\nSeries: Doors Open at 6\n\nTicke
+ ts: https://vidiotsfoundation.org/purchase/5063536/\nDetails: https://vidi
+ otsfoundation.org/movies/jackie-brown/
+URL:https://vidiotsfoundation.org/purchase/5063536/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5100611@vidiots-calendar
+DTSTART:20270120T033000Z
+DTEND:20270120T051400Z
+SUMMARY:Clerks II (2006)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Kevin Smith\nRun time: 97 min\nFor
+ mat: Digital\nLanguage: English\nSeries: Doors Open at 6\, Special Guests 
+ in Attendance\n\nTickets: https://vidiotsfoundation.org/purchase/5100611/\
+ nDetails: https://vidiotsfoundation.org/movies/clerks-ii/
+URL:https://vidiotsfoundation.org/purchase/5100611/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5090837@vidiots-calendar
+DTSTART:20270121T033000Z
+DTEND:20270121T054200Z
+SUMMARY:Raise the Red Lantern (1991)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Zhang Yimou\nRun time: 125 min\nFo
+ rmat: 4K Digital\nLanguage: Mandarin with English subtitles\nSeries: Commu
+ nity Partners\, Doors Open at 6\n\nTickets: https://vidiotsfoundation.org/
+ purchase/5090837/\nDetails: https://vidiotsfoundation.org/movies/raise-the
+ -red-lantern/
+URL:https://vidiotsfoundation.org/purchase/5090837/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5090835@vidiots-calendar
+DTSTART:20270123T030000Z
+DTEND:20270123T050000Z
+SUMMARY:The Conversation on 35mm (1974)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Francis Ford Coppola\nRun time: 11
+ 3 min\nFormat: 35mm Film\nLanguage: English\n\nTickets: https://vidiotsfou
+ ndation.org/purchase/5090835/\nDetails: https://vidiotsfoundation.org/movi
+ es/the-conversation/
+URL:https://vidiotsfoundation.org/purchase/5090835/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5090836@vidiots-calendar
+DTSTART:20270123T054500Z
+DTEND:20270123T073300Z
+SUMMARY:Alien vs. Predator (2004)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Paul W. S. Anderson\nRun time: 101
+  min\nFormat: Digital\nLanguage: English\nSeries: What the Friday?!?\n\nTi
+ ckets: https://vidiotsfoundation.org/purchase/5090836/\nDetails: https://v
+ idiotsfoundation.org/movies/alien-vs-predator/
+URL:https://vidiotsfoundation.org/purchase/5090836/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5090838@vidiots-calendar
+DTSTART:20270123T204500Z
+DTEND:20270123T223000Z
+SUMMARY:Matilda (1996)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Danny DeVito\nRun time: 98 min\nFo
+ rmat: Digital\nLanguage: English\nSeries: Films for Everyone\n\nTickets: h
+ ttps://vidiotsfoundation.org/purchase/5090838/\nDetails: https://vidiotsfo
+ undation.org/movies/matilda/
+URL:https://vidiotsfoundation.org/purchase/5090838/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5090839@vidiots-calendar
+DTSTART:20270123T234500Z
+DTEND:20270124T015400Z
+SUMMARY:Some Like It Hot (1959)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Billy Wilder\nRun time: 122 min\nF
+ ormat: Digital\nLanguage: English\n\nTickets: https://vidiotsfoundation.or
+ g/purchase/5090839/\nDetails: https://vidiotsfoundation.org/movies/some-li
+ ke-it-hot/
+URL:https://vidiotsfoundation.org/purchase/5090839/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5090840@vidiots-calendar
+DTSTART:20270124T030000Z
+DTEND:20270124T044400Z
+SUMMARY:The Wedding Singer (1998)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Frank Coraci\nRun time: 97 min\nFo
+ rmat: Digital\nLanguage: English\n\nTickets: https://vidiotsfoundation.org
+ /purchase/5090840/\nDetails: https://vidiotsfoundation.org/movies/the-wedd
+ ing-singer/
+URL:https://vidiotsfoundation.org/purchase/5090840/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5090872@vidiots-calendar
+DTSTART:20270124T054500Z
+DTEND:20270124T080200Z
+SUMMARY:The Good\, the Bad\, the Weird on 35mm (2008)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Kim Jee-woon\nRun time: 130 min\nF
+ ormat: 35mm Film\nLanguage: Korean\, Mandarin\, and Japanese with English 
+ subtitles\n\nTickets: https://vidiotsfoundation.org/purchase/5090872/\nDet
+ ails: https://vidiotsfoundation.org/movies/the-good-the-bad-the-weird/
+URL:https://vidiotsfoundation.org/purchase/5090872/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5094340@vidiots-calendar
+DTSTART:20270124T210000Z
+DTEND:20270124T223700Z
+SUMMARY:Kung Fu Panda (2008)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: John Stevenson\, Mark Osborne\nRun
+  time: 90 min\nFormat: Digital\nLanguage: English\nSeries: Films for Every
+ one\n\nTickets: https://vidiotsfoundation.org/purchase/5094340/\nDetails: 
+ https://vidiotsfoundation.org/movies/kung-fu-panda/
+URL:https://vidiotsfoundation.org/purchase/5094340/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5097240@vidiots-calendar
+DTSTART:20270125T000000Z
+DTEND:20270125T014700Z
+SUMMARY:Black Narcissus (1947)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Emeric Pressburger\, Michael Powel
+ l\nRun time: 100 min\nFormat: Digital\nLanguage: English\n\nTickets: https
+ ://vidiotsfoundation.org/purchase/5097240/\nDetails: https://vidiotsfounda
+ tion.org/movies/black-narcissus/
+URL:https://vidiotsfoundation.org/purchase/5097240/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5094342@vidiots-calendar
+DTSTART:20270125T030000Z
+DTEND:20270125T051200Z
+SUMMARY:Coal Miner’s Daughter (1980)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Michael Apted\nRun time: 125 min\n
+ Format: Digital\nLanguage: English\n\nTickets: https://vidiotsfoundation.o
+ rg/purchase/5094342/\nDetails: https://vidiotsfoundation.org/movies/coal-m
+ iners-daughter/
+URL:https://vidiotsfoundation.org/purchase/5094342/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5097514@vidiots-calendar
+DTSTART:20270127T033000Z
+DTEND:20270127T050000Z
+SUMMARY:Persona (1966)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Ingmar Bergman\nRun time: 83 min\n
+ Format: Digital\nLanguage: Swedish with English subtitles\nSeries: Doors O
+ pen at 6\n\nTickets: https://vidiotsfoundation.org/purchase/5097514/\nDeta
+ ils: https://vidiotsfoundation.org/movies/persona/
+URL:https://vidiotsfoundation.org/purchase/5097514/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5097581@vidiots-calendar
+DTSTART:20270128T033000Z
+DTEND:20270128T052700Z
+SUMMARY:End of the Century: The Story of the Ramones (2003)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Jim Fields\, Michael Gramaglia\nRu
+ n time: 110 min\nFormat: 4K Digital\nLanguage: English\nSeries: Doors Open
+  at 6\, Groundbreaking Non-Fiction\n\nTickets: https://vidiotsfoundation.o
+ rg/purchase/5097581/\nDetails: https://vidiotsfoundation.org/movies/end-of
+ -the-century-the-story-of-the-ramones/
+URL:https://vidiotsfoundation.org/purchase/5097581/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5094839@vidiots-calendar
+DTSTART:20270129T033000Z
+DTEND:20270129T053500Z
+SUMMARY:The Wind Will Carry Us (1999)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Abbas Kiarostami\nRun time: 118 mi
+ n\nFormat: Digital\nLanguage: Persian (Farsi) and Kurdish with English sub
+ titles\nSeries: Doors Open at 6\n\nTickets: https://vidiotsfoundation.org/
+ purchase/5094839/\nDetails: https://vidiotsfoundation.org/movies/the-wind-
+ will-carry-us/
+URL:https://vidiotsfoundation.org/purchase/5094839/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5094800@vidiots-calendar
+DTSTART:20270130T054500Z
+DTEND:20270130T073700Z
+SUMMARY:Snakes on a Plane (2006)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: David R. Ellis\nRun time: 105 min\
+ nFormat: Digital\nLanguage: English\n\nTickets: https://vidiotsfoundation.
+ org/purchase/5094800/\nDetails: https://vidiotsfoundation.org/movies/snake
+ s-on-a-plane/
+URL:https://vidiotsfoundation.org/purchase/5094800/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5094826@vidiots-calendar
+DTSTART:20270130T210000Z
+DTEND:20270130T222600Z
+SUMMARY:One Hundred and One Dalmatians (1961)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Clyde Geronimi\, Hamilton Luske\, 
+ Wolfgang Reitherman\nRun time: 79 min\nFormat: Digital\nLanguage: English\
+ nSeries: Films for Everyone\n\nTickets: https://vidiotsfoundation.org/purc
+ hase/5094826/\nDetails: https://vidiotsfoundation.org/movies/one-hundred-a
+ nd-one-dalmatians/
+URL:https://vidiotsfoundation.org/purchase/5094826/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5094823@vidiots-calendar
+DTSTART:20270131T000000Z
+DTEND:20270131T014800Z
+SUMMARY:Mothra (1961)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Ishirō Honda\nRun time: 101 min\n
+ Format: Digital\nLanguage: Japanese with English subtitles\n\nTickets: htt
+ ps://vidiotsfoundation.org/purchase/5094823/\nDetails: https://vidiotsfoun
+ dation.org/movies/mothra/
+URL:https://vidiotsfoundation.org/purchase/5094823/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5094821@vidiots-calendar
+DTSTART:20270131T030000Z
+DTEND:20270131T050200Z
+SUMMARY:Adaptation. on 35mm (2002)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Spike Jonze\nRun time: 115 min\nFo
+ rmat: 35mm Film\nLanguage: English\n\nTickets: https://vidiotsfoundation.o
+ rg/purchase/5094821/\nDetails: https://vidiotsfoundation.org/movies/adapta
+ tion/
+URL:https://vidiotsfoundation.org/purchase/5094821/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5094822@vidiots-calendar
+DTSTART:20270131T054500Z
+DTEND:20270131T073100Z
+SUMMARY:Drag Me to Hell (2009)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Sam Raimi\nRun time: 99 min\nForma
+ t: Digital\nLanguage: English\n\nTickets: https://vidiotsfoundation.org/pu
+ rchase/5094822/\nDetails: https://vidiotsfoundation.org/movies/drag-me-to-
+ hell/
+URL:https://vidiotsfoundation.org/purchase/5094822/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5094830@vidiots-calendar
+DTSTART:20270131T210000Z
+DTEND:20270131T225500Z
+SUMMARY:Back to the Future Part II (1989)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Robert Zemeckis\nRun time: 108 min
+ \nFormat: Digital\nLanguage: English\nSeries: Films for Everyone\n\nTicket
+ s: https://vidiotsfoundation.org/purchase/5094830/\nDetails: https://vidio
+ tsfoundation.org/movies/back-to-the-future-part-ii/
+URL:https://vidiotsfoundation.org/purchase/5094830/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5094831@vidiots-calendar
+DTSTART:20270201T001500Z
+DTEND:20270201T015400Z
+SUMMARY:Hiroshima Mon Amour (1959)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Alain Resnais\nRun time: 92 min\nF
+ ormat: Digital\nLanguage: French and Japanese with English subtitles\n\nTi
+ ckets: https://vidiotsfoundation.org/purchase/5094831/\nDetails: https://v
+ idiotsfoundation.org/movies/hiroshima-mon-amour/
+URL:https://vidiotsfoundation.org/purchase/5094831/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5094837@vidiots-calendar
+DTSTART:20270201T030000Z
+DTEND:20270201T045400Z
+SUMMARY:The Trip (2011)
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nDirector: Michael Winterbottom\nRun time: 10
+ 7 min\nFormat: Digital\nLanguage: English\n\nTickets: https://vidiotsfound
+ ation.org/purchase/5094837/\nDetails: https://vidiotsfoundation.org/movies
+ /the-trip-2011/
+URL:https://vidiotsfoundation.org/purchase/5094837/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:showtime-5105101@vidiots-calendar
+DTSTART:20270204T033000Z
+DTEND:20270204T043700Z
+SUMMARY:Interstellar Sound Immersion – A Sci-Fi Sound Bath
+LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
+ 1
+DESCRIPTION:Screen: The Eagle\nRun time: 60 min\nSeries: Live Show\n\nTicke
+ ts: https://vidiotsfoundation.org/purchase/5105101/\nDetails: https://vidi
+ otsfoundation.org/special_events/interstellar-sound-immersion-a-sci-fi-sou
+ nd-bath/
+URL:https://vidiotsfoundation.org/purchase/5105101/
+TRANSP:TRANSPARENT
+DTSTAMP:20261226T231429Z
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR
