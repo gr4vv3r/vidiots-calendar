@@ -197,17 +197,18 @@ BEGIN:VEVENT
 UID:showtime-5044048@vidiots-calendar
 DTSTART:20261228T003000Z
 DTEND:20261228T022800Z
-SUMMARY:Bitter Christmas (2026)
+SUMMARY:[Walk-Up] Bitter Christmas (2026)
 LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
  CA 90041
-DESCRIPTION:Screen: MUBI Microcinema\nDirector: Pedro Almodóvar\nRun time:
-  111 min\nFormat: Digital\nLanguage: Spanish with English subtitles\n\nTic
- kets: https://vidiotsfoundation.org/purchase/5044048/\nDetails: https://vi
- diotsfoundation.org/movies/bitter-christmas/
-URL:https://vidiotsfoundation.org/purchase/5044048/
+DESCRIPTION:LIMITED WALK-UP: online tickets are gone. A limited number are 
+ sold at the box office 45 minutes before showtime\, first come\, first ser
+ ved.\n\nScreen: MUBI Microcinema\nDirector: Pedro Almodóvar\nRun time: 11
+ 1 min\nFormat: Digital\nLanguage: Spanish with English subtitles\n\nDetail
+ s: https://vidiotsfoundation.org/movies/bitter-christmas/
+URL:https://vidiotsfoundation.org/movies/bitter-christmas/
 TRANSP:TRANSPARENT
-DTSTAMP:20261226T231429Z
-SEQUENCE:0
+DTSTAMP:20261227T182958Z
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:showtime-5044049@vidiots-calendar
