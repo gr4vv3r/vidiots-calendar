@@ -749,17 +749,19 @@ BEGIN:VEVENT
 UID:showtime-5090593@vidiots-calendar
 DTSTART:20270108T033000Z
 DTEND:20270108T051600Z
-SUMMARY:Metropolitan on 35mm (1990)
+SUMMARY:[Walk-Up] Metropolitan on 35mm (1990)
 LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
  1
-DESCRIPTION:Screen: The Eagle\nDirector: Whit Stillman\nRun time: 99 min\nF
- ormat: 35mm Film\nLanguage: English\nSeries: Doors Open at 6\, Special Gue
- sts in Attendance\n\nTickets: https://vidiotsfoundation.org/purchase/50905
- 93/\nDetails: https://vidiotsfoundation.org/movies/metropolitan/
-URL:https://vidiotsfoundation.org/purchase/5090593/
+DESCRIPTION:LIMITED WALK-UP: online tickets are gone. A limited number are 
+ sold at the box office 45 minutes before showtime\, first come\, first ser
+ ved.\n\nScreen: The Eagle\nDirector: Whit Stillman\nRun time: 99 min\nForm
+ at: 35mm Film\nLanguage: English\nSeries: Doors Open at 6\, Special Guests
+  in Attendance\n\nDetails: https://vidiotsfoundation.org/movies/metropolit
+ an/
+URL:https://vidiotsfoundation.org/movies/metropolitan/
 TRANSP:TRANSPARENT
-DTSTAMP:20261226T231429Z
-SEQUENCE:0
+DTSTAMP:20261228T232436Z
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:showtime-5071552@vidiots-calendar
