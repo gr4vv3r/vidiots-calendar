@@ -379,17 +379,18 @@ BEGIN:VEVENT
 UID:showtime-4933284@vidiots-calendar
 DTSTART:20261231T003000Z
 DTEND:20261231T021300Z
-SUMMARY:When Harry Met Sally… (1989)
+SUMMARY:[Walk-Up] When Harry Met Sally… (1989)
 LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
  1
-DESCRIPTION:Screen: The Eagle\nDirector: Rob Reiner\nRun time: 96 min\nForm
- at: Digital\nLanguage: English\nSeries: Remembering Rob Reiner\n\nTickets:
-  https://vidiotsfoundation.org/purchase/4933284/\nDetails: https://vidiots
- foundation.org/movies/when-harry-met-sally/
-URL:https://vidiotsfoundation.org/purchase/4933284/
+DESCRIPTION:LIMITED WALK-UP: online tickets are gone. A limited number are 
+ sold at the box office 45 minutes before showtime\, first come\, first ser
+ ved.\n\nScreen: The Eagle\nDirector: Rob Reiner\nRun time: 96 min\nFormat:
+  Digital\nLanguage: English\nSeries: Remembering Rob Reiner\n\nDetails: ht
+ tps://vidiotsfoundation.org/movies/when-harry-met-sally/
+URL:https://vidiotsfoundation.org/movies/when-harry-met-sally/
 TRANSP:TRANSPARENT
-DTSTAMP:20261226T231429Z
-SEQUENCE:0
+DTSTAMP:20261229T204939Z
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:showtime-5044123@vidiots-calendar
