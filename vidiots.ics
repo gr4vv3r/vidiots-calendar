@@ -446,17 +446,18 @@ BEGIN:VEVENT
 UID:showtime-4933287@vidiots-calendar
 DTSTART:20261231T220000Z
 DTEND:20261231T235700Z
-SUMMARY:Sunset Boulevard (1950)
+SUMMARY:[Walk-Up] Sunset Boulevard (1950)
 LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
  1
-DESCRIPTION:Screen: The Eagle\nDirector: Billy Wilder\nRun time: 110 min\nF
- ormat: Digital\nLanguage: English\n\nTickets: https://vidiotsfoundation.or
- g/purchase/4933287/\nDetails: https://vidiotsfoundation.org/movies/sunset-
- boulevard/
-URL:https://vidiotsfoundation.org/purchase/4933287/
+DESCRIPTION:LIMITED WALK-UP: online tickets are gone. A limited number are 
+ sold at the box office 45 minutes before showtime\, first come\, first ser
+ ved.\n\nScreen: The Eagle\nDirector: Billy Wilder\nRun time: 110 min\nForm
+ at: Digital\nLanguage: English\n\nDetails: https://vidiotsfoundation.org/m
+ ovies/sunset-boulevard/
+URL:https://vidiotsfoundation.org/movies/sunset-boulevard/
 TRANSP:TRANSPARENT
-DTSTAMP:20261226T231429Z
-SEQUENCE:0
+DTSTAMP:20261230T233636Z
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:showtime-5044130@vidiots-calendar
@@ -526,33 +527,36 @@ BEGIN:VEVENT
 UID:showtime-5069713@vidiots-calendar
 DTSTART:20270102T224500Z
 DTEND:20270103T002100Z
-SUMMARY:Nuisance Bear (2026)
+SUMMARY:[Walk-Up] Nuisance Bear (2026)
 LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
  CA 90041
-DESCRIPTION:Screen: MUBI Microcinema\nDirector: Gabriela Osio Vanden\, Jack
-  Weisman\nRun time: 89 min\nFormat: Digital\nLanguage: English\nSeries: Gr
- oundbreaking Non-Fiction\n\nTickets: https://vidiotsfoundation.org/purchas
- e/5069713/\nDetails: https://vidiotsfoundation.org/movies/nuisance-bear/
-URL:https://vidiotsfoundation.org/purchase/5069713/
+DESCRIPTION:LIMITED WALK-UP: online tickets are gone. A limited number are 
+ sold at the box office 45 minutes before showtime\, first come\, first ser
+ ved.\n\nScreen: MUBI Microcinema\nDirector: Gabriela Osio Vanden\, Jack We
+ isman\nRun time: 89 min\nFormat: Digital\nLanguage: English\nSeries: Groun
+ dbreaking Non-Fiction\n\nDetails: https://vidiotsfoundation.org/movies/nui
+ sance-bear/
+URL:https://vidiotsfoundation.org/movies/nuisance-bear/
 TRANSP:TRANSPARENT
-DTSTAMP:20261226T231429Z
-SEQUENCE:0
+DTSTAMP:20261230T233636Z
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:showtime-5069714@vidiots-calendar
 DTSTART:20270103T013000Z
 DTEND:20270103T035900Z
-SUMMARY:Minotaur (2026)
+SUMMARY:[Walk-Up] Minotaur (2026)
 LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
  CA 90041
-DESCRIPTION:Screen: MUBI Microcinema\nDirector: Andrei Zvyagintsev\nRun tim
- e: 142 min\nFormat: Digital\nLanguage: French with English subtitles\n\nTi
- ckets: https://vidiotsfoundation.org/purchase/5069714/\nDetails: https://v
- idiotsfoundation.org/movies/minotaur/
-URL:https://vidiotsfoundation.org/purchase/5069714/
+DESCRIPTION:LIMITED WALK-UP: online tickets are gone. A limited number are 
+ sold at the box office 45 minutes before showtime\, first come\, first ser
+ ved.\n\nScreen: MUBI Microcinema\nDirector: Andrei Zvyagintsev\nRun time: 
+ 142 min\nFormat: Digital\nLanguage: French with English subtitles\n\nDetai
+ ls: https://vidiotsfoundation.org/movies/minotaur/
+URL:https://vidiotsfoundation.org/movies/minotaur/
 TRANSP:TRANSPARENT
-DTSTAMP:20261226T231429Z
-SEQUENCE:0
+DTSTAMP:20261230T233636Z
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:showtime-5063540@vidiots-calendar
@@ -1040,17 +1044,19 @@ BEGIN:VEVENT
 UID:showtime-5101145@vidiots-calendar
 DTSTART:20270115T030000Z
 DTEND:20270115T043700Z
-SUMMARY:Sweet 16mm – Shape-Shifting Animation
+SUMMARY:[Walk-Up] Sweet 16mm – Shape-Shifting Animation
 LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
  CA 90041
-DESCRIPTION:Screen: MUBI Microcinema\nRun time: 90 min\nFormat: 16mm Film\n
- Series: Sweet 16mm\n\nTickets: https://vidiotsfoundation.org/purchase/5101
- 145/\nDetails: https://vidiotsfoundation.org/movies/sweet-16mm-shape-shift
- ing-animation/
-URL:https://vidiotsfoundation.org/purchase/5101145/
+DESCRIPTION:LIMITED WALK-UP: online tickets are gone. A limited number are 
+ sold at the box office 45 minutes before showtime\, first come\, first ser
+ ved.\n\nScreen: MUBI Microcinema\nRun time: 90 min\nFormat: 16mm Film\nSer
+ ies: Sweet 16mm\n\nDetails: https://vidiotsfoundation.org/movies/sweet-16m
+ m-shape-shifting-animation/
+URL:https://vidiotsfoundation.org/movies/sweet-16mm-shape-shifting-animatio
+ n/
 TRANSP:TRANSPARENT
-DTSTAMP:20261226T231429Z
-SEQUENCE:0
+DTSTAMP:20261230T233636Z
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:showtime-5094317@vidiots-calendar
