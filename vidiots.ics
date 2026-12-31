@@ -446,18 +446,17 @@ BEGIN:VEVENT
 UID:showtime-4933287@vidiots-calendar
 DTSTART:20261231T220000Z
 DTEND:20261231T235700Z
-SUMMARY:[Walk-Up] Sunset Boulevard (1950)
+SUMMARY:Sunset Boulevard (1950)
 LOCATION:Vidiots (the Eagle)\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 9004
  1
-DESCRIPTION:LIMITED WALK-UP: online tickets are gone. A limited number are 
- sold at the box office 45 minutes before showtime\, first come\, first ser
- ved.\n\nScreen: The Eagle\nDirector: Billy Wilder\nRun time: 110 min\nForm
- at: Digital\nLanguage: English\n\nDetails: https://vidiotsfoundation.org/m
- ovies/sunset-boulevard/
-URL:https://vidiotsfoundation.org/movies/sunset-boulevard/
+DESCRIPTION:Screen: The Eagle\nDirector: Billy Wilder\nRun time: 110 min\nF
+ ormat: Digital\nLanguage: English\n\nTickets: https://vidiotsfoundation.or
+ g/purchase/4933287/\nDetails: https://vidiotsfoundation.org/movies/sunset-
+ boulevard/
+URL:https://vidiotsfoundation.org/purchase/4933287/
 TRANSP:TRANSPARENT
-DTSTAMP:20261230T233636Z
-SEQUENCE:1
+DTSTAMP:20261231T203455Z
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:showtime-5044130@vidiots-calendar
