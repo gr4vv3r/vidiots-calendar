@@ -494,17 +494,19 @@ BEGIN:VEVENT
 UID:showtime-5090556@vidiots-calendar
 DTSTART:20270102T201500Z
 DTEND:20270102T215100Z
-SUMMARY:Nuisance Bear (2026)
+SUMMARY:[Walk-Up] Nuisance Bear (2026)
 LOCATION:Vidiots (MUBI Microcinema)\, 4884 Eagle Rock Blvd\, Los Angeles\, 
  CA 90041
-DESCRIPTION:Screen: MUBI Microcinema\nDirector: Gabriela Osio Vanden\, Jack
-  Weisman\nRun time: 89 min\nFormat: Digital\nLanguage: English\nSeries: Gr
- oundbreaking Non-Fiction\n\nTickets: https://vidiotsfoundation.org/purchas
- e/5090556/\nDetails: https://vidiotsfoundation.org/movies/nuisance-bear/
-URL:https://vidiotsfoundation.org/purchase/5090556/
+DESCRIPTION:LIMITED WALK-UP: online tickets are gone. A limited number are 
+ sold at the box office 45 minutes before showtime\, first come\, first ser
+ ved.\n\nScreen: MUBI Microcinema\nDirector: Gabriela Osio Vanden\, Jack We
+ isman\nRun time: 89 min\nFormat: Digital\nLanguage: English\nSeries: Groun
+ dbreaking Non-Fiction\n\nDetails: https://vidiotsfoundation.org/movies/nui
+ sance-bear/
+URL:https://vidiotsfoundation.org/movies/nuisance-bear/
 TRANSP:TRANSPARENT
-DTSTAMP:20261226T231429Z
-SEQUENCE:0
+DTSTAMP:20270101T205412Z
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:showtime-5063537@vidiots-calendar
